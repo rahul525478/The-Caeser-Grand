@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Caeser Grand | Luxury Hotel</title>
+  <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="shortcut icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <script defer src="index.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="logo-link">
+      <img class="nav-logo" src="images/logo-white.svg" alt="The Caeser Grand Logo">
+    </a>
+    <nav class="navbar">
+      <ul class="nav-list">
+        <li class="nav-link"><a href="index.html" class="active">Home</a></li>
+        <li class="nav-link"><a href="about.html">About</a></li>
+        <li class="nav-link"><a href="rooms.html">Rooms</a></li>
+        <li class="nav-link"><a href="dining.html">Dining</a></li>
+        <li class="nav-link"><a href="amenities.html">Amenities</a></li>
+        <li class="nav-link"><a href="events.html">Events</a></li>
+        <li class="nav-link"><a href="gallery.html">Gallery</a></li>
+        <li class="nav-link"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html" class="btn nav-btn">Make Reservation</a>
+    <div class="mobile-navbar-btn">
+      <i class="fa-solid fa-bars mobile-nav-icon" id="menu-btn"></i>
+      <i class="fa-solid fa-xmark mobile-nav-icon" id="close-btn" style="display:none;"></i>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="video/video1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-content">
+      <h2>Dive into Ultimate Luxury</h2>
+      <h1>The Caeser Grand</h1>
+      <p>Experience an unforgettable stay where elegance meets unparalleled comfort. Discover the pinnacle of hospitality at our world-class luxury hotel.</p>
+      <a href="contact.html" class="btn">Discover More</a>
+    </div>
+  </section>
+
+  <!-- Booking Bar -->
+  <div class="container reveal-up">
+    <div class="booking-bar">
+      <form class="booking-form">
+        <div class="booking-field">
+          <label>Check-In</label>
+          <input type="date" required>
+        </div>
+        <div class="booking-field">
+          <label>Check-Out</label>
+          <input type="date" required>
+        </div>
+        <div class="booking-field">
+          <label>Guests</label>
+          <select required>
+            <option>1 Adult</option>
+            <option selected>2 Adults</option>
+            <option>2 Adults, 1 Child</option>
+            <option>2 Adults, 2 Children</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label>Room Type</label>
+          <select required>
+            <option>All Rooms</option>
+            <option>Deluxe City View</option>
+            <option>Premium Suite</option>
+            <option>Presidential Suite</option>
+          </select>
+        </div>
+        <button type="submit" class="btn" style="align-self: flex-end;">Check Availability</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Welcome / About Teaser -->
+  <section class="section bg-alt">
+    <div class="container">
+      <div class="split-layout reveal-up">
+        <div class="split-image">
+          <img class="lazy-img" src="images/Gallary Section/gallery-1.jpeg" data-src="images/Gallary Section/gallery-1.jpeg" alt="Hotel Interior">
+        </div>
+        <div class="split-content">
+          <div class="section-title" style="text-align: left; margin-bottom: 2rem;">
+            <h2>An Escape from Reality</h2>
+          </div>
+          <p>Welcome to The Caeser Grand, where every detail is crafted to provide a sanctuary of luxury and tranquility. Our iconic property offers breathtaking views, exquisite dining, and world-class amenities designed to exceed your highest expectations.</p>
+          <p>Whether you are here for a romantic getaway, a corporate retreat, or a family vacation, our dedicated staff is committed to making your stay truly exceptional.</p>
+          <a href="about.html" class="btn btn-outline" style="margin-top: 1.5rem;">Read Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section">
+    <div class="container text-center reveal-up">
+      <div class="section-title">
+        <h2>Why Choose Caser Grand</h2>
+        <p>Unmatched elegance and service tailored for the modern luxury traveler.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-body" style="align-items: center; text-align: center;">
+            <i class="fa-solid fa-crown" style="font-size: 4rem; color: var(--btn); margin-bottom: 2rem;"></i>
+            <h3>Royal Treatment</h3>
+            <p>Every guest receives personalized VIP service from the moment of arrival to departure.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body" style="align-items: center; text-align: center;">
+            <i class="fa-solid fa-utensils" style="font-size: 4rem; color: var(--btn); margin-bottom: 2rem;"></i>
+            <h3>Michelin-Star Dining</h3>
+            <p>Savor culinary masterpieces crafted by world-renowned chefs in our exclusive restaurants.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body" style="align-items: center; text-align: center;">
+            <i class="fa-solid fa-spa" style="font-size: 4rem; color: var(--btn); margin-bottom: 2rem;"></i>
+            <h3>Holistic Wellness</h3>
+            <p>Rejuvenate in our award-winning spa featuring therapies inspired by ancient traditions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Rooms -->
+  <section class="section bg-alt">
+    <div class="container reveal-up">
+      <div class="section-title">
+        <h2>Luxurious Accommodations</h2>
+        <p>Choose from our selection of beautifully appointed rooms and suites, each offering the perfect blend of comfort and sophisticated style.</p>
+      </div>
+      
+      <div class="grid grid-3">
+        <!-- Room 1 -->
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Gallary Section/gallery-3.jpeg" data-src="images/Gallary Section/gallery-3.jpeg" alt="Deluxe Room">
+          </div>
+          <div class="card-body">
+            <h3>Deluxe City View</h3>
+            <span class="price-tag">From $299 / night</span>
+            <p>Spacious room featuring modern elegance, a king-size bed, and stunning views of the city skyline.</p>
+            <a href="rooms.html" class="btn btn-outline">View Details</a>
+          </div>
+        </div>
+        
+        <!-- Room 2 -->
+        <div class="card">
+          <div class="offer-badge">Honeymoon Offer</div>
+          <div class="card-img">
+            <img class="lazy-img" src="images/Gallary Section/gallery-5.jpeg" data-src="images/Gallary Section/gallery-5.jpeg" alt="Premium Suite">
+          </div>
+          <div class="card-body">
+            <h3>Premium Suite</h3>
+            <span class="price-tag">From $499 / night</span>
+            <p>Experience expansive living space with a separate lounge area, luxurious bathroom, and premium amenities.</p>
+            <a href="rooms.html" class="btn btn-outline">View Details</a>
+          </div>
+        </div>
+        
+        <!-- Room 3 -->
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Gallary Section/gallery-2.jpeg" data-src="images/Gallary Section/gallery-2.jpeg" alt="Presidential Suite">
+          </div>
+          <div class="card-body">
+            <h3>Presidential Suite</h3>
+            <span class="price-tag">From $999 / night</span>
+            <p>The ultimate luxury experience offering panoramic views, personalized butler service, and exclusive privileges.</p>
+            <a href="rooms.html" class="btn btn-outline">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guest Testimonials -->
+  <section class="section">
+    <div class="container reveal-up">
+      <div class="section-title">
+        <h2>Guest Experiences</h2>
+        <p>Hear what our esteemed guests have to say about their stay at The Caeser Grand.</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="testimonial-card">
+          <i class="fa-solid fa-quote-left"></i>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"The most incredible hotel experience of my life. The attention to detail, the pristine rooms, and the world-class service made our anniversary truly unforgettable."</p>
+          <div class="author">
+            <img src="https://i.pravatar.cc/60?img=1" alt="Guest" style="border-radius:50%; width:60px; height:60px;">
+            <div class="author-info">
+              <h4>Sarah & James</h4>
+              <span>Stayed in the Premium Suite</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <i class="fa-solid fa-quote-left"></i>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"From the moment we arrived, the concierge took care of everything. The culinary offerings are out of this world, and the spa is a sanctuary. Highly recommended!"</p>
+          <div class="author">
+            <img src="https://i.pravatar.cc/60?img=11" alt="Guest" style="border-radius:50%; width:60px; height:60px;">
+            <div class="author-info">
+              <h4>Michael T.</h4>
+              <span>Business Traveler</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awards Banner -->
+  <section class="bg-alt" style="padding-bottom: 2rem;">
+    <div class="container reveal-up">
+      <div class="awards-banner">
+        <div class="award-item">
+          <i class="fa-solid fa-award"></i>
+          <h4>5-Star Luxury Resort</h4>
+          <p>Global Hospitality Awards</p>
+        </div>
+        <div class="award-item">
+          <i class="fa-solid fa-wine-glass"></i>
+          <h4>Best Fine Dining 2026</h4>
+          <p>Culinary Excellence</p>
+        </div>
+        <div class="award-item">
+          <i class="fa-solid fa-leaf"></i>
+          <h4>Green Hotel Certified</h4>
+          <p>Eco-Tourism Council</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <img src="images/logo-white.svg" alt="The Caeser Grand Logo">
+          </a>
+          <p>55 St. Avenue, Las Vegas, Nevada<br>The ultimate destination for luxury and comfort.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="newsletter">
+          <h4>Subscribe to our Newsletter</h4>
+          <p style="color: #cbd5e1; margin-bottom: 1.5rem; font-size: 1.4rem;">Get the latest updates and exclusive offers.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-nav">
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="dining.html">Dining</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>Copyright &copy; <span id="copyright"></span> The Caeser Grand. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

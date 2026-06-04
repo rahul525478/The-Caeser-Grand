@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services & Amenities | The Caeser Grand</title>
+  <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="shortcut icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <script defer src="index.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="logo-link">
+      <img class="nav-logo" src="images/logo-white.svg" alt="The Caeser Grand Logo">
+    </a>
+    <nav class="navbar">
+      <ul class="nav-list">
+        <li class="nav-link"><a href="index.html">Home</a></li>
+        <li class="nav-link"><a href="about.html">About</a></li>
+        <li class="nav-link"><a href="rooms.html">Rooms</a></li>
+        <li class="nav-link"><a href="dining.html">Dining</a></li>
+        <li class="nav-link"><a href="amenities.html" class="active">Amenities</a></li>
+        <li class="nav-link"><a href="events.html">Events</a></li>
+        <li class="nav-link"><a href="gallery.html">Gallery</a></li>
+        <li class="nav-link"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html" class="btn nav-btn">Make Reservation</a>
+    <div class="mobile-navbar-btn">
+      <i class="fa-solid fa-bars mobile-nav-icon" id="menu-btn"></i>
+      <i class="fa-solid fa-xmark mobile-nav-icon" id="close-btn" style="display:none;"></i>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="video/video4.mp4" type="video/mp4">
+    </video>
+    <div class="page-header-content">
+      <h1>Luxurious Services</h1>
+      <p>Pamper Yourself</p>
+    </div>
+  </header>
+
+  <!-- Virtual Experience / Core Amenities -->
+  <section class="section">
+    <div class="container reveal-up">
+      <div class="section-title">
+        <h2>Virtual Hotel Experience</h2>
+        <p>Explore the stunning facilities available exclusively to our guests.</p>
+      </div>
+      <div class="grid grid-3">
+        <!-- Amenity 1 -->
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Service Section/facilities-list-bg.jpg" data-src="images/Service Section/facilities-list-bg.jpg" alt="Private Pools">
+          </div>
+          <div class="card-body">
+            <h3>Private Infinity Pools</h3>
+            <p>Relax in our temperature-controlled private pools designed for ultimate comfort, featuring panoramic skyline views.</p>
+          </div>
+        </div>
+        
+        <!-- Amenity 2 -->
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Service Section/games.jpg" data-src="images/Service Section/games.jpg" alt="VIP Casino">
+          </div>
+          <div class="card-body">
+            <h3>VIP Casino</h3>
+            <p>Experience the thrill of high-stakes gaming in our exclusive VIP casino environment reserved for distinguished guests.</p>
+          </div>
+        </div>
+
+        <!-- Amenity 3 -->
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Gallary Section/gallery-4.jpeg" data-src="images/Gallary Section/gallery-4.jpeg" alt="Executive Lounge">
+          </div>
+          <div class="card-body">
+            <h3>Executive Lounge</h3>
+            <p>A quiet retreat offering complimentary evening cocktails, high-speed connectivity, and private meeting spaces.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wellness & Spa -->
+  <section class="section bg-alt">
+    <div class="container reveal-up">
+      <div class="split-layout">
+        <div class="split-content">
+          <h2>Wellness & Spa Experience</h2>
+          <p>Rejuvenate your mind and body with our comprehensive range of holistic spa treatments. Our state-of-the-art wellness center includes:</p>
+          <ul style="margin-bottom: 2rem; padding-left: 2rem; color: var(--para);">
+            <li>Aromatherapy and Deep Tissue Massages</li>
+            <li>Guided sunrise yoga sessions</li>
+            <li>Advanced fitness center with personal trainers</li>
+            <li>Thermal suites and hydrotherapy pools</li>
+          </ul>
+        </div>
+        <div class="split-image">
+          <img class="lazy-img" src="images/Member Section/member-section-2.jpg" data-src="images/Member Section/member-section-2.jpg" alt="Spa & Wellness">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Luxury Concierge -->
+  <section class="section">
+    <div class="container text-center reveal-up">
+      <div class="section-title">
+        <h2>Luxury Concierge Services</h2>
+        <p>Your wish is our command. We provide unparalleled travel support and personalized experiences.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card" style="border:none; box-shadow:none;">
+          <i class="fa-solid fa-car-side" style="font-size: 4rem; color: var(--btn); margin-bottom: 2rem;"></i>
+          <h3>Chauffeur & Transfers</h3>
+          <p>Seamless airport transfers and private limousines at your disposal.</p>
+        </div>
+        <div class="card" style="border:none; box-shadow:none;">
+          <i class="fa-solid fa-ticket" style="font-size: 4rem; color: var(--btn); margin-bottom: 2rem;"></i>
+          <h3>Entertainment Booking</h3>
+          <p>Priority reservations for sold-out shows, fine dining, and exclusive events.</p>
+        </div>
+        <div class="card" style="border:none; box-shadow:none;">
+          <i class="fa-solid fa-plane-departure" style="font-size: 4rem; color: var(--btn); margin-bottom: 2rem;"></i>
+          <h3>Tailored Itineraries</h3>
+          <p>Customized city tours and bespoke local experiences curated just for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <img src="images/logo-white.svg" alt="The Caeser Grand Logo">
+          </a>
+          <p>55 St. Avenue, Las Vegas, Nevada<br>The ultimate destination for luxury and comfort.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="newsletter">
+          <h4>Subscribe to our Newsletter</h4>
+          <p style="color: #cbd5e1; margin-bottom: 1.5rem; font-size: 1.4rem;">Get the latest updates and exclusive offers.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="dining.html">Dining</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>Copyright &copy; <span id="copyright"></span> The Caeser Grand. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

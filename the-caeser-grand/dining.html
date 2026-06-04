@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dining | The Caeser Grand</title>
+  <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="shortcut icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <script defer src="index.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="logo-link">
+      <img class="nav-logo" src="images/logo-white.svg" alt="The Caeser Grand Logo">
+    </a>
+    <nav class="navbar">
+      <ul class="nav-list">
+        <li class="nav-link"><a href="index.html">Home</a></li>
+        <li class="nav-link"><a href="about.html">About</a></li>
+        <li class="nav-link"><a href="rooms.html">Rooms</a></li>
+        <li class="nav-link"><a href="dining.html" class="active">Dining</a></li>
+        <li class="nav-link"><a href="amenities.html">Amenities</a></li>
+        <li class="nav-link"><a href="events.html">Events</a></li>
+        <li class="nav-link"><a href="gallery.html">Gallery</a></li>
+        <li class="nav-link"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html" class="btn nav-btn">Make Reservation</a>
+    <div class="mobile-navbar-btn">
+      <i class="fa-solid fa-bars mobile-nav-icon" id="menu-btn"></i>
+      <i class="fa-solid fa-xmark mobile-nav-icon" id="close-btn" style="display:none;"></i>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="video/video3.mp4" type="video/mp4">
+    </video>
+    <div class="page-header-content">
+      <h1>Culinary Excellence</h1>
+      <p>A Journey of Taste</p>
+    </div>
+  </header>
+
+  <!-- Dining Options -->
+  <section class="section">
+    <div class="container">
+      <div class="split-layout reveal-up" style="margin-bottom: 8rem;">
+        <div class="split-image">
+          <img class="lazy-img" src="images/Service Section/world-class1.jpg" data-src="images/Service Section/world-class1.jpg" alt="Fine Dining">
+        </div>
+        <div class="split-content">
+          <h2>The Grand Restaurant</h2>
+          <p>Experience fine dining at its best with a menu curated by Michelin-starred chefs. We offer a selection of international cuisines, perfectly paired with our extensive wine collection.</p>
+          <ul style="margin-bottom: 2rem; padding-left: 2rem; color: var(--para);">
+            <li><strong>Breakfast:</strong> 7:00 AM - 10:30 AM</li>
+            <li><strong>Lunch:</strong> 12:00 PM - 3:00 PM</li>
+            <li><strong>Dinner:</strong> 7:00 PM - 11:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split-layout reveal-up">
+        <div class="split-content">
+          <h2>In-Room Dining</h2>
+          <p>Enjoy our world-class culinary creations in the comfort and privacy of your room. Available 24/7, our in-room dining menu offers everything from light snacks to multi-course meals.</p>
+          <p>Perfect for late-night cravings or a romantic dinner on your balcony.</p>
+        </div>
+        <div class="split-image">
+          <img class="lazy-img" src="images/Gallary Section/gallery-6.png" data-src="images/Gallary Section/gallery-6.png" alt="In-Room Dining">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Culinary Showcase -->
+  <section class="section bg-alt">
+    <div class="container reveal-up">
+      <div class="section-title">
+        <h2>Culinary Showcase</h2>
+        <p>Signature dishes recommended by Executive Chef Anton Michel.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Service Section/world-class1.jpg" data-src="images/Service Section/world-class1.jpg" alt="Truffle Risotto">
+          </div>
+          <div class="card-body">
+            <h3>Truffle Risotto</h3>
+            <p>Aborio rice slowly cooked in rich vegetable broth, finished with aged Parmigiano-Reggiano and freshly shaved black truffles.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Event Section/event-3.jpg" data-src="images/Event Section/event-3.jpg" alt="Wagyu Ribeye">
+          </div>
+          <div class="card-body">
+            <h3>Wagyu Ribeye</h3>
+            <p>Premium A5 Japanese Wagyu beef, seared to perfection, served with asparagus and a delicate red wine reduction.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Gallary Section/gallery-6.png" data-src="images/Gallary Section/gallery-6.png" alt="Signature Dessert">
+          </div>
+          <div class="card-body">
+            <h3>Gold Leaf Chocolate Dome</h3>
+            <p>Valrhona dark chocolate mousse, molten raspberry center, elegantly adorned with edible 24k gold leaf.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <img src="images/logo-white.svg" alt="The Caeser Grand Logo">
+          </a>
+          <p>55 St. Avenue, Las Vegas, Nevada<br>The ultimate destination for luxury and comfort.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="newsletter">
+          <h4>Subscribe to our Newsletter</h4>
+          <p style="color: #cbd5e1; margin-bottom: 1.5rem; font-size: 1.4rem;">Get the latest updates and exclusive offers.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="dining.html">Dining</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>Copyright &copy; <span id="copyright"></span> The Caeser Grand. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

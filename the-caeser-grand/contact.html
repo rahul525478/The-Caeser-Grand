@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & FAQ | The Caeser Grand</title>
+  <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="shortcut icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <script defer src="index.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="logo-link">
+      <img class="nav-logo" src="images/logo-white.svg" alt="The Caeser Grand Logo">
+    </a>
+    <nav class="navbar">
+      <ul class="nav-list">
+        <li class="nav-link"><a href="index.html">Home</a></li>
+        <li class="nav-link"><a href="about.html">About</a></li>
+        <li class="nav-link"><a href="rooms.html">Rooms</a></li>
+        <li class="nav-link"><a href="dining.html">Dining</a></li>
+        <li class="nav-link"><a href="amenities.html">Amenities</a></li>
+        <li class="nav-link"><a href="events.html">Events</a></li>
+        <li class="nav-link"><a href="gallery.html">Gallery</a></li>
+        <li class="nav-link"><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html" class="btn nav-btn">Make Reservation</a>
+    <div class="mobile-navbar-btn">
+      <i class="fa-solid fa-bars mobile-nav-icon" id="menu-btn"></i>
+      <i class="fa-solid fa-xmark mobile-nav-icon" id="close-btn" style="display:none;"></i>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <header class="page-header" style="background-image: url('images/contact-us-hero-bg.jpg');">
+    <div class="page-header-content">
+      <h1>Contact & FAQ</h1>
+      <p>We're Here to Assist You</p>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container reveal-up">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2 style="margin-bottom: 3rem;">Get in Touch</h2>
+          
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Location</h4>
+              <p>55 St. Avenue, Las Vegas, Nevada</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+1 (800) 123-4567</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>reservations@caesergrand.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h2 style="margin-bottom: 2rem;">Make an Inquiry</h2>
+          <form class="booking-form" style="display:block;">
+            <div class="grid grid-2" style="gap: 2rem; margin-bottom: 2rem;">
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="First Name" required>
+              </div>
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="Last Name" required>
+              </div>
+            </div>
+            
+            <div class="grid grid-2" style="gap: 2rem; margin-bottom: 2rem;">
+              <div class="form-group">
+                <input type="email" class="form-control" placeholder="Email Address" required>
+              </div>
+              <div class="form-group">
+                <input type="tel" class="form-control" placeholder="Phone Number" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <textarea class="form-control" placeholder="Your Message or Special Request"></textarea>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive FAQ Center -->
+  <section class="section bg-alt">
+    <div class="container reveal-up" style="max-width: 800px;">
+      <div class="section-title text-center">
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about your stay.</p>
+      </div>
+
+      <div class="faq-container" style="background:#fff; border-radius:8px; padding:2rem; box-shadow:var(--shadow-sm);">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What are the check-in and check-out times?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Check-in time is from 3:00 PM, and check-out time is until 12:00 PM (Noon). Late check-outs may be requested subject to availability.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Is the hotel pet-friendly?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>We welcome small pets up to 25 lbs in designated pet-friendly suites. An additional cleaning fee applies. Please notify us during booking.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Do you offer airport transfer services?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, our luxury concierge team can arrange private chauffeur services from McCarran International Airport. Please contact us 48 hours prior to arrival.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Are dining reservations required?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>While not strictly required, we highly recommend making reservations for our signature restaurants, especially on weekends and holidays, to ensure availability.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <img src="images/logo-white.svg" alt="The Caeser Grand Logo">
+          </a>
+          <p>55 St. Avenue, Las Vegas, Nevada<br>The ultimate destination for luxury and comfort.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="newsletter">
+          <h4>Subscribe to our Newsletter</h4>
+          <p style="color: #cbd5e1; margin-bottom: 1.5rem; font-size: 1.4rem;">Get the latest updates and exclusive offers.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="dining.html">Dining</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>Copyright &copy; <span id="copyright"></span> The Caeser Grand. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms & Suites | The Caeser Grand</title>
+  <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="shortcut icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <script defer src="index.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="logo-link">
+      <img class="nav-logo" src="images/logo-white.svg" alt="The Caeser Grand Logo">
+    </a>
+    <nav class="navbar">
+      <ul class="nav-list">
+        <li class="nav-link"><a href="index.html">Home</a></li>
+        <li class="nav-link"><a href="about.html">About</a></li>
+        <li class="nav-link"><a href="rooms.html" class="active">Rooms</a></li>
+        <li class="nav-link"><a href="dining.html">Dining</a></li>
+        <li class="nav-link"><a href="amenities.html">Amenities</a></li>
+        <li class="nav-link"><a href="events.html">Events</a></li>
+        <li class="nav-link"><a href="gallery.html">Gallery</a></li>
+        <li class="nav-link"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html" class="btn nav-btn">Make Reservation</a>
+    <div class="mobile-navbar-btn">
+      <i class="fa-solid fa-bars mobile-nav-icon" id="menu-btn"></i>
+      <i class="fa-solid fa-xmark mobile-nav-icon" id="close-btn" style="display:none;"></i>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="video/video2.mp4" type="video/mp4">
+    </video>
+    <div class="page-header-content">
+      <h1>Rooms & Suites</h1>
+      <p>Your Private Sanctuary</p>
+    </div>
+  </header>
+
+  <!-- Special Offers & Packages -->
+  <section class="section bg-alt">
+    <div class="container reveal-up">
+      <div class="section-title">
+        <h2>Special Offers & Packages</h2>
+        <p>Elevate your stay with our exclusive, curated luxury packages.</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card" style="flex-direction: row; align-items: center;">
+          <div class="card-img" style="flex: 1; height: 100%;">
+            <img class="lazy-img" src="images/Gallary Section/gallery-5.jpeg" data-src="images/Gallary Section/gallery-5.jpeg" alt="Honeymoon Package">
+          </div>
+          <div class="card-body" style="flex: 1;">
+            <h3>Honeymoon Retreat</h3>
+            <p>Includes complimentary champagne on arrival, a 60-minute couples massage, and guaranteed late check-out.</p>
+            <a href="contact.html" class="btn btn-outline">Claim Offer</a>
+          </div>
+        </div>
+        <div class="card" style="flex-direction: row; align-items: center;">
+          <div class="card-img" style="flex: 1; height: 100%;">
+            <img class="lazy-img" src="images/Gallary Section/gallery-1.jpeg" data-src="images/Gallary Section/gallery-1.jpeg" alt="Business Executive">
+          </div>
+          <div class="card-body" style="flex: 1;">
+            <h3>Business Executive</h3>
+            <p>Access to the exclusive Executive Lounge, high-speed premium Wi-Fi, and complimentary pressing service.</p>
+            <a href="contact.html" class="btn btn-outline">Claim Offer</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms List -->
+  <section class="section">
+    <div class="container reveal-up">
+      <div class="section-title">
+        <h2>Our Collections</h2>
+      </div>
+      <div class="grid grid-3">
+        <!-- Room 1 -->
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Gallary Section/gallery-3.jpeg" data-src="images/Gallary Section/gallery-3.jpeg" alt="Deluxe Room">
+          </div>
+          <div class="card-body">
+            <h3>Deluxe City View</h3>
+            <span class="price-tag">From $299 / night</span>
+            <p>Spacious room featuring modern elegance, a king-size bed, and stunning views of the city skyline.</p>
+            <ul style="margin-bottom: 2rem; padding-left: 2rem;">
+              <li>Free Wi-Fi</li>
+              <li>Mini Bar</li>
+              <li>24/7 Room Service</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+        
+        <!-- Room 2 -->
+        <div class="card">
+          <div class="offer-badge">Bestseller</div>
+          <div class="card-img">
+            <img class="lazy-img" src="images/Gallary Section/gallery-5.jpeg" data-src="images/Gallary Section/gallery-5.jpeg" alt="Premium Suite">
+          </div>
+          <div class="card-body">
+            <h3>Premium Suite</h3>
+            <span class="price-tag">From $499 / night</span>
+            <p>Experience expansive living space with a separate lounge area, luxurious bathroom, and premium amenities.</p>
+            <ul style="margin-bottom: 2rem; padding-left: 2rem;">
+              <li>Free Wi-Fi</li>
+              <li>Lounge Access</li>
+              <li>Jacuzzi</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+        
+        <!-- Room 3 -->
+        <div class="card">
+          <div class="card-img">
+            <img class="lazy-img" src="images/Gallary Section/gallery-2.jpeg" data-src="images/Gallary Section/gallery-2.jpeg" alt="Presidential Suite">
+          </div>
+          <div class="card-body">
+            <h3>Presidential Suite</h3>
+            <span class="price-tag">From $999 / night</span>
+            <p>The ultimate luxury experience offering panoramic views, personalized butler service, and exclusive privileges.</p>
+            <ul style="margin-bottom: 2rem; padding-left: 2rem;">
+              <li>Private Butler</li>
+              <li>Balcony</li>
+              <li>Limousine Transfer</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Room Comparison -->
+  <section class="section bg-alt">
+    <div class="container reveal-up">
+      <div class="section-title">
+        <h2>Luxury Room Comparison</h2>
+        <p>Find the perfect accommodation tailored exactly to your needs.</p>
+      </div>
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Room Category</th>
+            <th>Size</th>
+            <th>Max Occupancy</th>
+            <th>View</th>
+            <th>Executive Lounge</th>
+            <th>Butler Service</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Deluxe City View</strong></td>
+            <td>45 sqm</td>
+            <td>2 Adults, 1 Child</td>
+            <td>City Skyline</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td><strong>Premium Suite</strong></td>
+            <td>85 sqm</td>
+            <td>3 Adults</td>
+            <td>Ocean / City</td>
+            <td><i class="fa-solid fa-check"></i> Included</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td><strong>Presidential Suite</strong></td>
+            <td>150 sqm</td>
+            <td>4 Adults</td>
+            <td>Panoramic Ocean</td>
+            <td><i class="fa-solid fa-check"></i> Included</td>
+            <td><i class="fa-solid fa-check"></i> 24/7 Dedicated</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <img src="images/logo-white.svg" alt="The Caeser Grand Logo">
+          </a>
+          <p>55 St. Avenue, Las Vegas, Nevada<br>The ultimate destination for luxury and comfort.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="newsletter">
+          <h4>Subscribe to our Newsletter</h4>
+          <p style="color: #cbd5e1; margin-bottom: 1.5rem; font-size: 1.4rem;">Get the latest updates and exclusive offers.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="dining.html">Dining</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>Copyright &copy; <span id="copyright"></span> The Caeser Grand. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
